@@ -1,0 +1,254 @@
+{
+ "pregunta": "¿Qué pasó con los aviones de Amelia Earhart, el Vuelo 19 y el Star Dust?",
+ "respuesta": "El avión de Amelia Earhart desapareció el 2 de julio de 1937 cerca de la isla Howland y nunca se ha encontrado; la versión oficial es que se quedó sin combustible y cayó al mar.{1} Los cinco Avenger del Vuelo 19 se perdieron el 5 de diciembre de 1945 frente a Florida y tampoco han aparecido; la Marina acabó atribuyéndolo a una «causa desconocida».{7} El Star Dust desapareció el 2 de agosto de 1947 sobre los Andes y sus restos empezaron a salir del glaciar del Tupungato en 1998.{9}",
+ "cronologia": [
+  {
+   "fecha": "2 de julio de 1937",
+   "texto": "Amelia Earhart y su navegante, Fred Noonan, despegan de Lae (Nueva Guinea) hacia la isla Howland, donde los espera el guardacostas Itasca.{1}",
+   "certeza": "documentado"
+  },
+  {
+   "fecha": "2 de julio de 1937, 07:42",
+   "texto": "El Itasca recibe su voz: «Debemos estar encima de ustedes, pero no los vemos. La gasolina se está acabando».{2}{3}",
+   "certeza": "documentado"
+  },
+  {
+   "fecha": "2 de julio de 1937, 08:43",
+   "texto": "Último mensaje registrado con hora: «Estamos en la línea 157 337».{2}{3} Después no se vuelve a oír al avión con certeza.{1}",
+   "certeza": "documentado"
+  },
+  {
+   "fecha": "Julio de 1937",
+   "texto": "La Marina y la Guardia Costera la buscan durante más de dos semanas sin encontrar nada.{1}",
+   "certeza": "documentado"
+  },
+  {
+   "fecha": "Septiembre de 1940",
+   "texto": "En la isla Gardner, hoy Nikumaroro, aparecen trece huesos humanos. Un médico de Fiyi, D. W. Hoodless, concluye que son de un hombre. Los huesos se pierden después.{12}",
+   "certeza": "documentado"
+  },
+  {
+   "fecha": "5 de diciembre de 1945",
+   "texto": "Cinco bombarderos TBM Avenger, con 14 hombres, despegan de la base aeronaval de Fort Lauderdale (Florida) para un ejercicio de navegación. Los dirige el teniente Charles Taylor.{7}{8}",
+   "certeza": "documentado"
+  },
+  {
+   "fecha": "5 de diciembre de 1945, tarde",
+   "texto": "Taylor informa por radio de que sus brújulas no funcionan y de que cree estar sobre los cayos de Florida.{7}{8}",
+   "certeza": "documentado"
+  },
+  {
+   "fecha": "5 de diciembre de 1945, 19:27",
+   "texto": "Un hidroavión Martin Mariner despega para buscarlos. Manda un mensaje de rutina a las 19:30 y no se vuelve a saber de él.{7} Un petrolero ve llamas sobre el mar esa noche.{7}",
+   "certeza": "documentado"
+  },
+  {
+   "fecha": "2 de agosto de 1947",
+   "texto": "El Star Dust, un Avro Lancastrian de la compañía British South American Airways, vuela de Buenos Aires a Santiago de Chile.{9}",
+   "certeza": "documentado"
+  },
+  {
+   "fecha": "2 de agosto de 1947, 17:41 GMT",
+   "texto": "Último mensaje en Morse: «ETA SANTIAGO 17.45 HRS STENDEC». La última palabra se repite.{9}{10}",
+   "certeza": "documentado"
+  },
+  {
+   "fecha": "1998",
+   "texto": "Dos montañeros argentinos encuentran un motor Rolls-Royce Merlin, metal retorcido y jirones de ropa en el monte Tupungato, a unos 80 kilómetros de Santiago.{9}{11}",
+   "certeza": "documentado"
+  },
+  {
+   "fecha": "2000",
+   "texto": "Una expedición del Ejército argentino recupera más restos del avión y restos humanos.{11}",
+   "certeza": "documentado"
+  },
+  {
+   "fecha": "2018",
+   "texto": "El antropólogo Richard Jantz revisa las medidas conservadas y afirma que los huesos son compatibles con Earhart.{12}",
+   "certeza": "discutido"
+  },
+  {
+   "fecha": "Octubre de 2026",
+   "texto": "Una expedición de la Universidad de Purdue a la isla de Nikumaroro descarta que una forma vista en la laguna sea el avión de Earhart: eran árboles.{4}",
+   "certeza": "documentado"
+  }
+ ],
+ "versiones": [
+  {
+   "version": "Amelia Earhart se quedó sin combustible y cayó al mar cerca de Howland.{1}",
+   "quien": "Investigación oficial de Estados Unidos{1}",
+   "estado": "versión oficial; el avión no se ha encontrado{1}"
+  },
+  {
+   "version": "Amelia Earhart aterrizó en la isla Gardner, hoy Nikumaroro, y murió allí. En 1940 se encontraron huesos humanos en la isla, que luego se perdieron.{12}",
+   "quien": "TIGHAR y otros investigadores{12}",
+   "estado": "hipótesis no probada; discutida{12}{4}"
+  },
+  {
+   "version": "Amelia Earhart fue capturada por los japoneses en las islas Marshall. Una foto presentada en 2017 como prueba resultó estar publicada en un libro de 1935.{6}",
+   "quien": "Varios autores y familiares de Earhart{1}",
+   "estado": "no comprobado; la foto quedó desacreditada{6}"
+  },
+  {
+   "version": "El Vuelo 19 se desorientó: Taylor confundió unas islas con los cayos de Florida y la escuadrilla acabó sobre mar abierto hasta quedarse sin combustible.{7}",
+   "quien": "Primer informe de la Marina de Estados Unidos{7}",
+   "estado": "la Marina lo cambió después a «causa desconocida»{7}"
+  },
+  {
+   "version": "El Star Dust bajó antes de tiempo porque un viento de frente muy fuerte a gran altura, la corriente en chorro, lo había frenado. La tripulación creyó haber cruzado los Andes y chocó contra la montaña.{9}{11}",
+   "quien": "Investigación argentina de 2000 y especialistas citados por NOVA{9}{11}",
+   "estado": "explicación más aceptada{9}"
+  }
+ ],
+ "contexto": [
+  "Amelia Earhart fue la primera mujer en cruzar el Atlántico sola en avión, en 1932. En 1937 intentaba ser la primera mujer en dar la vuelta al mundo.{1}",
+  "Antes de salir dejó una nota para su marido, George Putnam, por si no volvía. En ella escribió que las mujeres debían intentar hacer lo que habían intentado los hombres y que, si fracasaban, su fracaso debía ser un reto para otras.{5}",
+  "Cuando llegó a Lae ya llevaba unos 35 000 kilómetros de viaje. La isla Howland, su siguiente escala, mide unos 2000 metros de largo y sobresale tres metros del mar.{1}",
+  "El Vuelo 19 desapareció en la zona que después se llamaría el Triángulo de las Bermudas.{7}",
+  "El Star Dust era un bombardero Lancaster de la Segunda Guerra Mundial convertido en avión de pasajeros. Llevaba seis pasajeros: una mujer y cinco hombres.{9} Para 2002, el ADN había identificado a cinco de las ocho víctimas británicas.{9}"
+ ],
+ "sabemos": [
+  "Las frases de radio de Earhart a las 07:42 y a las 08:43 constan en el registro del Itasca.{2}{3}",
+  "El Itasca no pudo localizarla con su radiogoniómetro.{1}",
+  "Ni el avión de Earhart ni los cinco Avenger del Vuelo 19 han aparecido.{1}{7}",
+  "El hidroavión Mariner que salió a buscar al Vuelo 19 tampoco volvió.{7}",
+  "El último mensaje del Star Dust fue «ETA SANTIAGO 17.45 HRS STENDEC», recibido según el informe oficial «alto y claro», pero muy rápido.{10}",
+  "Los restos del Star Dust aparecieron en el glaciar del Tupungato a partir de 1998.{9}{11}"
+ ],
+ "discute": [
+  "Dónde cayó el avión de Earhart: en el mar cerca de Howland o en Nikumaroro.{1}{4}",
+  "Si los huesos hallados en Nikumaroro en 1940 eran de Earhart. Un médico de la época dijo que eran de un hombre; un análisis de 2018 de las medidas conservadas defendió que encajaban con ella.{12}",
+  "Por qué la Marina cambió su conclusión sobre el Vuelo 19. Según Wikipedia, fue después de que la madre de Taylor protestara porque se culpaba a su hijo sin tener los aviones ni los cuerpos.{7}",
+  "Qué significa «STENDEC». Es un anagrama de «descent» («descenso»), y en Morse tiene exactamente los mismos puntos y rayas que «SCTI AR», el código del aeropuerto de Santiago seguido de «cambio». Ninguna explicación se ha demostrado.{9}"
+ ],
+ "ensenanza": [
+  "Los tres casos dependen de unas pocas frases de radio. Lo que se dijo está registrado; lo que pasó después hay que deducirlo.{2}{7}{10}",
+  "El Star Dust muestra que «desaparecido sin dejar rastro» puede significar solo «todavía no encontrado».{9}"
+ ],
+ "fuentes": [
+  {
+   "id": 1,
+   "url": "https://en.wikipedia.org/wiki/Amelia_Earhart",
+   "txt": "Amelia Earhart",
+   "autor": "Wikipedia en inglés",
+   "tipo": "enciclopedia"
+  },
+  {
+   "id": 2,
+   "url": "https://www.archives.gov/college-park/highlights/earhart-log",
+   "txt": "Radio log of the USCGC Itasca (2 de julio de 1937)",
+   "autor": "National Archives de Estados Unidos",
+   "tipo": "archivo"
+  },
+  {
+   "id": 3,
+   "url": "https://tighar.org/Projects/Earhart/Archives/Research/Bulletins/49_LastWords/49_LastWords.html",
+   "txt": "Last Words",
+   "autor": "TIGHAR (The International Group for Historic Aircraft Recovery)",
+   "tipo": "web"
+  },
+  {
+   "id": 4,
+   "url": "https://www.purdue.edu/newsroom/2026/Q4/search-for-amelia-earharts-plane-continues-after-taraia-object-expedition-on-nikumaroro-rules-out-latest-hypothesis/",
+   "txt": "Search for Amelia Earhart’s plane continues after Taraia Object expedition on Nikumaroro rules out latest hypothesis",
+   "autor": "Universidad de Purdue, octubre de 2026",
+   "tipo": "prensa"
+  },
+  {
+   "id": 5,
+   "url": "https://blogs.loc.gov/bibliomania/2024/03/06/the-skys-the-limit-amelia-earhart-and-the-national-womans-party/",
+   "txt": "The Sky’s the Limit: Amelia Earhart and the National Woman’s Party",
+   "autor": "Biblioteca del Congreso de Estados Unidos, 6 de marzo de 2024",
+   "tipo": "archivo"
+  },
+  {
+   "id": 6,
+   "url": "https://www.nationalgeographic.com/history/article/amelia-earhart-lost-photograph-discredited-spd",
+   "txt": "Amelia Earhart «lost photograph» discredited",
+   "autor": "National Geographic, 2017",
+   "tipo": "prensa"
+  },
+  {
+   "id": 7,
+   "url": "https://en.wikipedia.org/wiki/Flight_19",
+   "txt": "Flight 19",
+   "autor": "Wikipedia en inglés",
+   "tipo": "enciclopedia"
+  },
+  {
+   "id": 8,
+   "url": "https://www.historynet.com/five-tbm-avenger-bombers-lost-in-the-bermuda-triangle/",
+   "txt": "Five TBM Avenger Bombers Lost in the Bermuda Triangle",
+   "autor": "Ron Edwards, Aviation History (HistoryNet)",
+   "tipo": "prensa"
+  },
+  {
+   "id": 9,
+   "url": "https://en.wikipedia.org/wiki/1947_BSAA_Avro_Lancastrian_Star_Dust_accident",
+   "txt": "1947 BSAA Avro Lancastrian Star Dust accident",
+   "autor": "Wikipedia en inglés",
+   "tipo": "enciclopedia"
+  },
+  {
+   "id": 10,
+   "url": "https://www.pbs.org/wgbh/nova/vanished/sten_report.html",
+   "txt": "Informe oficial del accidente del Star Dust (Ministerio de Aviación Civil británico, 1947)",
+   "autor": "NOVA / PBS",
+   "tipo": "archivo"
+  },
+  {
+   "id": 11,
+   "url": "https://www.pbs.org/wgbh/nova/transcripts/2802vanished.html",
+   "txt": "Vanished! (transcripción del documental)",
+   "autor": "NOVA / PBS, 2001",
+   "tipo": "web"
+  },
+  {
+   "id": 12,
+   "url": "https://en.wikipedia.org/wiki/Nikumaroro",
+   "txt": "Nikumaroro",
+   "autor": "Wikipedia en inglés",
+   "tipo": "enciclopedia"
+  }
+ ],
+ "saberMas": [
+  "Informe de la junta de investigación de la Marina sobre la pérdida del Vuelo 19 (1946), citado por Wikipedia.",
+  "Informe C.A. 106 del Ministerio de Aviación Civil británico sobre el Star Dust (1947), reproducido por NOVA."
+ ],
+ "saberMasNota": "Estas obras aparecen citadas o comentadas en las fuentes consultadas. No las hemos leído directamente.",
+ "notaImagenes": "Las imágenes de este artículo son recreaciones ilustrativas generadas con inteligencia artificial. No son fotografías de la época, no retratan a personas reales y los textos que aparecen en ellas son inventados.",
+ "imagenes": [
+  {
+   "despues": "contexto:2",
+   "src": "/img/aviones-desaparecidos-ilustracion-un-bimotor-plateado-en-una-pista",
+   "alt": "Ilustración de un avión bimotor plateado en una pista",
+   "pie": "El avión de Earhart era un Lockheed Electra bimotor. Recreación.",
+   "w": 1000,
+   "h": 472
+  },
+  {
+   "despues": "cronologia",
+   "src": "/img/aviones-desaparecidos-ilustracion-un-operador-de-radio-con-auriculares",
+   "alt": "Ilustración de un operador de radio con auriculares ante sus aparatos",
+   "pie": "Los tres casos dependen de lo que se oyó por radio. Recreación.",
+   "w": 1000,
+   "h": 562
+  },
+  {
+   "despues": "versiones",
+   "src": "/img/aviones-desaparecidos-ilustracion-un-hidroavion-sobre-el-mar-de-noche",
+   "alt": "Ilustración de un hidroavión sobre el mar de noche",
+   "pie": "Un hidroavión Mariner salió a buscar al Vuelo 19 y tampoco volvió. Recreación.",
+   "w": 1000,
+   "h": 562
+  },
+  {
+   "despues": "sabemos",
+   "src": "/img/aviones-desaparecidos-ilustracion-soldados-subiendo-por-un-glaciar",
+   "alt": "Ilustración de soldados subiendo por un glaciar",
+   "pie": "En 2000, el Ejército argentino subió al glaciar del Tupungato a recuperar los restos del Star Dust. Recreación.",
+   "w": 1000,
+   "h": 562
+  }
+ ]
+}

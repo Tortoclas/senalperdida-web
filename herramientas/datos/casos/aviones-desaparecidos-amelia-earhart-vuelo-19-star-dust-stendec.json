@@ -1,0 +1,89 @@
+{
+ "slug": "aviones-desaparecidos-amelia-earhart-vuelo-19-star-dust-stendec",
+ "titulo": "Aviones desaparecidos: Amelia Earhart, el Vuelo 19 y el Star Dust, que apareció 51 años después",
+ "desc": "Tres aviones que nunca llegaron: Amelia Earhart (1937), el Vuelo 19 (1945) y el Star Dust y su «STENDEC» (1947). Qué se sabe y qué no de cada caso.",
+ "lead": "En diez años, tres aviones dejan de responder a la radio cuando ya casi han llegado. Una aviadora que busca una isla diminuta en el Pacífico, cinco bombarderos perdidos frente a Florida y un avión de pasajeros que, sobre los Andes, manda una palabra que nadie entiende. Solo uno de los tres ha aparecido.",
+ "lugar": "Océano Pacífico, costa de Florida y cordillera de los Andes, 1937-1947",
+ "cat": "Misterio",
+ "corto": "Tres aviones desaparecidos",
+ "fuentes": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Amelia_Earhart",
+   "txt": "Amelia Earhart (Wikipedia en inglés)"
+  },
+  {
+   "url": "https://www.archives.gov/college-park/highlights/earhart-log",
+   "txt": "Radio log of the USCGC Itasca (2 de julio de 1937) (National Archives de Estados Unidos)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Flight_19",
+   "txt": "Flight 19 (Wikipedia en inglés)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/1947_BSAA_Avro_Lancastrian_Star_Dust_accident",
+   "txt": "1947 BSAA Avro Lancastrian Star Dust accident (Wikipedia en inglés)"
+  },
+  {
+   "url": "https://www.pbs.org/wgbh/nova/vanished/sten_report.html",
+   "txt": "Informe oficial del accidente del Star Dust (Ministerio de Aviación Civil británico, 1947) (NOVA / PBS)"
+  }
+ ],
+ "cap": "Recreaciones generadas con IA. No muestran a ninguna persona real.",
+ "saltoGal": false,
+ "galClase": "",
+ "saltoMas": false,
+ "ogimg": "/img/aviones-desaparecidos-imagen-para-compartir.jpg",
+ "publicado": "2026-12-04",
+ "modificado": "2026-12-04",
+ "orden": -14,
+ "ordenMapa": 29,
+ "portada": "/img/aviones-desaparecidos-portada-del-caso.jpg",
+ "figs": [
+  {
+   "src": "/img/aviones-desaparecidos-ilustracion-un-bombardero-avenger-suelta-una-bomba-de-practicas-sobre-el-mar.jpg",
+   "srcset": "/img/aviones-desaparecidos-ilustracion-un-bombardero-avenger-suelta-una-bomba-de-practicas-sobre-el-mar-640.jpg 640w, /img/aviones-desaparecidos-ilustracion-un-bombardero-avenger-suelta-una-bomba-de-practicas-sobre-el-mar.jpg 1000w",
+   "sizes": "(max-width:560px) 72vw, 220px",
+   "alt": "Ilustración de un bombardero Avenger que suelta una bomba de prácticas sobre el mar",
+   "w": 1000,
+   "h": 562
+  },
+  {
+   "src": "/img/aviones-desaparecidos-ilustracion-un-avion-de-cuatro-motores-en-una-tormenta-de-nieve.jpg",
+   "srcset": "/img/aviones-desaparecidos-ilustracion-un-avion-de-cuatro-motores-en-una-tormenta-de-nieve-640.jpg 640w, /img/aviones-desaparecidos-ilustracion-un-avion-de-cuatro-motores-en-una-tormenta-de-nieve.jpg 1000w",
+   "sizes": "(max-width:560px) 72vw, 220px",
+   "alt": "Ilustración de un avión de cuatro motores en una tormenta de nieve",
+   "w": 1000,
+   "h": 562
+  },
+  {
+   "src": "/img/aviones-desaparecidos-ilustracion-un-motor-de-avion-entre-la-nieve-y-las-rocas.jpg",
+   "srcset": "/img/aviones-desaparecidos-ilustracion-un-motor-de-avion-entre-la-nieve-y-las-rocas-640.jpg 640w, /img/aviones-desaparecidos-ilustracion-un-motor-de-avion-entre-la-nieve-y-las-rocas.jpg 1000w",
+   "sizes": "(max-width:560px) 72vw, 220px",
+   "alt": "Ilustración de un motor de avión entre la nieve y las rocas",
+   "w": 1000,
+   "h": 562
+  }
+ ],
+ "vtop": {
+  "saltoAntes": false,
+  "texto": "Míralo en vídeo",
+  "botones": [
+   {
+    "href": "https://www.youtube.com/watch?v=WmRsrxX59Rw",
+    "boton": "Ver en YouTube"
+   }
+  ]
+ },
+ "video": {
+  "formato": "largo",
+  "etiqueta": "Vídeo en YouTube (español)",
+  "id": "WmRsrxX59Rw",
+  "titulo": "Aviones desaparecidos: Amelia Earhart, el Vuelo 19 y el que apareció 51 años después",
+  "subido": "2026-12-04T12:00:00+01:00"
+ },
+ "tituloSeo": "Aviones perdidos: Earhart, Vuelo 19, Star Dust",
+ "mapa": {
+  "lat": -33.358,
+  "lon": -69.77
+ }
+}
