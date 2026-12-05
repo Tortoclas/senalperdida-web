@@ -20,7 +20,8 @@ function cargar() {
 const tarjeta = (d, o) => { o = o || {}; return `<a class="card pc${o.dest ? ' dest' : ''}" data-cat="${d.cat}" href="/casos/${d.slug}/"><div class="ph"><img src="${d.portada}" alt="" width="640" height="800" loading="${o.dest ? 'eager' : 'lazy'}"><span class="chip" data-cat="${d.cat}">${d.cat}</span></div><div class="cb">${o.dest ? '<span class="etq">Último caso</span>' : ''}<span class="eyebrow">${d.lugar}</span><h3>${ea(d.titulo)}</h3><p>${ea(d.desc)}</p></div></a>`; };
 // Más casos: los de la misma etiqueta primero y luego el resto en el orden de la portada, cuatro en total
 function masCasos(d, todos) {
-  const otros = todos.filter(x => x.slug !== d.slug);
+  // rotado desde el caso actual: así cada página enlaza a casos distintos y no siempre a los mismos cuatro
+  const i = todos.findIndex(x => x.slug === d.slug), otros = i < 0 ? todos : todos.slice(i + 1).concat(todos.slice(0, i));
   return '<div class="grid" style="margin-bottom:0">' + otros.filter(x => x.cat === d.cat).concat(otros.filter(x => x.cat !== d.cat)).slice(0, 4).map(x => tarjeta(x)).join('') + '</div>';
 }
 // Imágenes entre secciones: A.imagenes = [{ despues: 'cronologia' | 'versiones' | 'contexto:N' | 'sabemos' | 'ensenanza:N', src, alt, pie, w, h }]
