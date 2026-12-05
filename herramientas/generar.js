@@ -199,13 +199,13 @@ ${x.parrafos.map((t, i) => `<p class="lead">${ea(t)}${i === x.parrafos.length - 
 }
 // Sitemap: las entradas que ya existen no se tocan; se añaden las de los casos nuevos justo detrás de la portada, el más reciente primero
 const ex = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const videoMap = d => d.video ? `<video:video><video:thumbnail_loc>https://i.ytimg.com/vi/${d.video.id}/hqdefault.jpg</video:thumbnail_loc><video:title>${ex(d.titulo)}</video:title><video:description>${ex(d.desc)}</video:description><video:player_loc>https://www.youtube.com/embed/${d.video.id}</video:player_loc><video:publication_date>${d.video.subido}</video:publication_date><video:family_friendly>yes</video:family_friendly></video:video>` : '';
 function sitemap(todos) {
   const f = path.join(RAIZ, 'sitemap.xml'), h = fs.readFileSync(f, 'utf8');
   // Fechas reales: la lastmod de cada caso sale de d.modificado (solo cambia cuando se edita el caso)
   const fechas = (t) => { for (const d of todos) { const re = new RegExp('(<loc>' + SITIO.replace(/[.]/g, '\\.') + '/casos/' + d.slug + '/</loc><lastmod>)[^<]*(</lastmod>)'); if (d.modificado) t = t.replace(re, '$1' + d.modificado + '$2'); } return t; };
   const nuevos = todos.filter(d => !h.includes(`<loc>${SITIO}/casos/${d.slug}/</loc>`)); if (!nuevos.length) return catMap(imagenes(fechas(h), todos), todos);
-  const ent = d => `<url><loc>${SITIO}/casos/${d.slug}/</loc><lastmod>${d.modificado}</lastmod><priority>0.8</priority>` + d.figs.map(g => `<image:image><image:loc>${SITIO}${g.src}</image:loc><image:caption>${ex(g.alt)}</image:caption></image:image>`).join('') +
-    (d.video ? `<video:video><video:thumbnail_loc>https://i.ytimg.com/vi/${d.video.id}/hqdefault.jpg</video:thumbnail_loc><video:title>${ex(d.titulo)}</video:title><video:description>${ex(d.desc)}</video:description><video:player_loc>https://www.youtube.com/embed/${d.video.id}</video:player_loc><video:publication_date>${d.video.subido}</video:publication_date><video:family_friendly>yes</video:family_friendly></video:video>` : '') + '</url>\n';
+  const ent = d => `<url><loc>${SITIO}/casos/${d.slug}/</loc><lastmod>${d.modificado}</lastmod><priority>0.8</priority>` + d.figs.map(g => `<image:image><image:loc>${SITIO}${g.src}</image:loc><image:caption>${ex(g.alt)}</image:caption></image:image>`).join('') + videoMap(d) + '</url>\n';
   const i = h.indexOf('\n', h.indexOf('<loc>' + SITIO + '/</loc>')) + 1;
   return catMap(imagenes(fechas(h.slice(0, i) + nuevos.map(ent).join('') + h.slice(i)), todos), todos);
 }
@@ -222,10 +222,14 @@ function imagenesDePagina(html) {
 }
 function imagenes(h, todos) {
   for (const d of todos) {
-    const re = new RegExp('(<loc>' + SITIO.replace(/[.]/g, '\\.') + '/casos/' + d.slug + '/</loc><lastmod>[^<]*</lastmod><priority>[^<]*</priority>)(?:<image:image>.*?</image:image>)*');
-    const imgs = imagenesDePagina(pagina(d, todos)).map(g => `<image:image><image:loc>${SITIO}${g.src}</image:loc><image:caption>${ex(g.alt)}</image:caption></image:image>`).join('');
+    // imágenes y vídeo se rehacen siempre (antes el vídeo solo entraba si el caso era nuevo: el de Chernóbil, añadido después, faltaba)
+    const re = new RegExp('(<loc>' + SITIO.replace(/[.]/g, '\\.') + '/casos/' + d.slug + '/</loc><lastmod>[^<]*</lastmod><priority>[^<]*</priority>)(?:<image:image>.*?</image:image>)*(?:<video:video>.*?</video:video>)?');
+    const imgs = imagenesDePagina(pagina(d, todos)).map(g => `<image:image><image:loc>${SITIO}${g.src}</image:loc><image:caption>${ex(g.alt)}</image:caption></image:image>`).join('') + videoMap(d);
     h = h.replace(re, (_, a) => a + imgs);
   }
+  // la portada cambia cada vez que entra un caso: su fecha es la del caso más reciente
+  const ult = todos.map(d => d.modificado).filter(Boolean).sort().pop();
+  if (ult) h = h.replace(new RegExp('(<loc>' + SITIO.replace(/[.]/g, '\\.') + '/</loc><lastmod>)[^<]*(</lastmod>)'), (_, a, b) => a + ult + b);
   return h;
 }
 
