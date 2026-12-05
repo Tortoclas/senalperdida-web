@@ -61,22 +61,21 @@
    "h": 1778
   }
  ],
- "_nota": "5 dic 2026: el Short cMf7YwTIxRo ya no está en YouTube (retirado). Vídeo oculto hasta tener el enlace nuevo: volver a llamar vtop y video a estas dos claves.",
- "vtopRetirado": {
+ "vtop": {
   "saltoAntes": false,
   "texto": "Míralo en vídeo",
   "botones": [
    {
-    "href": "https://www.youtube.com/shorts/cMf7YwTIxRo",
+    "href": "https://www.youtube.com/shorts/OPyVHEM9ouM",
     "boton": "Ver en YouTube"
    }
   ]
  },
- "videoRetirado": {
+ "video": {
   "formato": "short",
   "etiqueta": "Short en YouTube (español)",
-  "id": "cMf7YwTIxRo",
-  "titulo": "Hombre de Somerton: muerto en una playa y un código sin descifrar",
-  "subido": "2026-11-21T12:00:00+01:00"
+  "id": "OPyVHEM9ouM",
+  "titulo": "El hombre de Somerton: muerto en una playa y un papel en persa",
+  "subido": "2026-11-21T09:04:40-08:00"
  }
 }
