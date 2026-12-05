@@ -1,0 +1,146 @@
+{
+ "pregunta": "¿Quién era Jack el Destripador y qué decía la carta «Desde el infierno»?",
+ "respuesta": "Jack el Destripador es el nombre que se dio al asesino de al menos cinco mujeres en el barrio londinense de Whitechapel entre el 31 de agosto y el 9 de noviembre de 1888. Nunca fue identificado.{1} La carta «Desde el infierno» llegó a George Lusk el 16 de octubre de 1888 con medio riñón humano conservado; su autor decía haberse comido la otra mitad.{2} Si la escribió el asesino sigue sin saberse.{2}",
+ "cronologia": [
+  {
+   "fecha": "31 de agosto de 1888",
+   "texto": "Aparece asesinada Mary Ann Nichols, la primera de las cinco víctimas «canónicas».{1}{2}",
+   "certeza": "documentado"
+  },
+  {
+   "fecha": "8 de septiembre de 1888",
+   "texto": "Hacia las seis de la mañana aparece el cuerpo de Annie Chapman en un patio del 29 de Hanbury Street, en Spitalfields.{1}",
+   "certeza": "documentado"
+  },
+  {
+   "fecha": "27 de septiembre de 1888",
+   "texto": "La agencia Central News recibe la carta «Dear Boss», firmada «Jack the Ripper». De ahí sale el nombre.{2}",
+   "certeza": "documentado"
+  },
+  {
+   "fecha": "30 de septiembre de 1888",
+   "texto": "En la misma noche son asesinadas Elizabeth Stride y Catherine Eddowes. A Eddowes le falta el riñón izquierdo.{2}{1}",
+   "certeza": "documentado"
+  },
+  {
+   "fecha": "1 de octubre de 1888",
+   "texto": "Central News recibe una postal, la «Saucy Jacky», el día después del doble crimen.{2}",
+   "certeza": "documentado"
+  },
+  {
+   "fecha": "16 de octubre de 1888",
+   "texto": "George Lusk recibe la carta «From hell», con matasellos del día 15, y una caja con medio riñón humano.{2}",
+   "certeza": "documentado"
+  },
+  {
+   "fecha": "9 de noviembre de 1888",
+   "texto": "Mary Jane Kelly aparece asesinada en su habitación del 13 de Miller's Court. Se la considera la última víctima.{1}",
+   "certeza": "documentado"
+  },
+  {
+   "fecha": "13 de febrero de 1891",
+   "texto": "Último de los once asesinatos que la policía agrupó como «los crímenes de Whitechapel», iniciados en abril de 1888. No se pudieron unir todos al mismo asesino.{1}",
+   "certeza": "documentado"
+  },
+  {
+   "fecha": "1894",
+   "texto": "Melville Macnaghten, jefe de la policía de investigación, escribe que el asesino tuvo «5 víctimas, y solo 5». Su informe nombra a tres sospechosos.{1}",
+   "certeza": "documentado"
+  }
+ ],
+ "versiones": [
+  {
+   "version": "La carta «Desde el infierno» la escribió el asesino: es distinta de las cientos de cartas falsas, no va firmada como «Jack the Ripper» y llegó con medio riñón.{2}",
+   "quien": "Varios investigadores y peritos caligráficos citados por Wikipedia{2}",
+   "estado": "no comprobado; las opiniones están divididas{2}"
+  },
+  {
+   "version": "El riñón lo consiguieron estudiantes de medicina y la carta era una broma.{2}",
+   "quien": "Opinión médica de la época; el propio Lusk lo creía{2}",
+   "estado": "no comprobado{2}"
+  },
+  {
+   "version": "El asesino era Aaron Kosminski, un barbero de Whitechapel, según un análisis de ADN de un chal.{1}",
+   "quien": "Un estudio de ADN posterior{1}",
+   "estado": "discutido, no se pudo repetir y la revista que lo publicó emitió una nota de reserva{1}"
+  }
+ ],
+ "contexto": [
+  "Las víctimas eran mujeres muy pobres de los barrios bajos del East End, muchas de ellas prostitutas. El asesino les cortaba el cuello y después las mutilaba.{1}",
+  "La policía, la prensa y el público recibieron cientos de cartas que decían ser del asesino. En algún momento los investigadores llegaron a tener unas 1000 cartas relacionadas con el caso.{2}{1}",
+  "En lo peor de la investigación se vendían cada día más de un millón de ejemplares de periódicos con noticias de los crímenes. Muchas noticias eran inventadas.{1}",
+  "Thomas Bond, cirujano de la policía, escribió en 1888 una descripción del asesino que se considera el perfil criminal más antiguo que se conserva.{1}"
+ ],
+ "sabemos": [
+  "Las cinco víctimas «canónicas» son Mary Ann Nichols, Annie Chapman, Elizabeth Stride, Catherine Eddowes y Mary Jane Kelly.{1}",
+  "La carta «Desde el infierno» llegó con medio riñón humano conservado en alcohol. A Catherine Eddowes el asesino le había sacado un riñón.{2}",
+  "La letra de la carta «Desde el infierno» es distinta de la de «Dear Boss» y la postal «Saucy Jacky», que se parecen entre sí.{2}",
+  "Nadie fue detenido ni juzgado por los crímenes.{1}"
+ ],
+ "discute": [
+  "Cuántas mujeres mató. Hay quien solo une con seguridad tres crímenes y hay quien le atribuye seis.{1}",
+  "Qué dijo de verdad el médico Thomas Openshaw sobre el riñón. Las noticias de la época se contradicen; según el historiador Philip Sugden, solo se puede afirmar que era humano y del lado izquierdo.{2}",
+  "Si alguna de las cartas es del asesino. Hay quien piensa que todas las escribieron bromistas o periodistas que querían vender más.{2}",
+  "Las pruebas de ADN que señalan a Kosminski o al pintor Walter Sickert. Los métodos han sido criticados y las cartas están demasiado manipuladas para dar resultados fiables.{1}"
+ ],
+ "ensenanza": [
+  "El nombre «Jack el Destripador» no lo eligió la policía: salió de una carta que probablemente era falsa.{2}",
+  "Sin pruebas forenses fiables, cualquiera puede ser acusado más de un siglo después. Por eso hay tantos sospechosos y ninguna respuesta.{1}"
+ ],
+ "fuentes": [
+  {
+   "id": 1,
+   "url": "https://en.wikipedia.org/wiki/Jack_the_Ripper",
+   "txt": "Jack the Ripper",
+   "autor": "Wikipedia en inglés",
+   "tipo": "enciclopedia"
+  },
+  {
+   "id": 2,
+   "url": "https://en.wikipedia.org/wiki/From_Hell_letter",
+   "txt": "From Hell letter",
+   "autor": "Wikipedia en inglés",
+   "tipo": "enciclopedia"
+  }
+ ],
+ "saberMas": [
+  "Philip Sugden, «The Complete History of Jack the Ripper», citado por Wikipedia.",
+  "Stewart P. Evans y Donald Rumbelow, «Jack the Ripper: Scotland Yard Investigates», citado por Wikipedia."
+ ],
+ "saberMasNota": "Estas obras aparecen citadas o comentadas en las fuentes consultadas. No las hemos leído directamente.",
+ "notaImagenes": "Las imágenes de este artículo son recreaciones ilustrativas generadas con inteligencia artificial. No son fotografías de la época y no retratan a personas reales.",
+ "imagenes": [
+  {
+   "despues": "contexto:0",
+   "src": "/img/jack-el-destripador-ilustracion-un-callejon-empedrado-de-londres-de-noche-con-una-farola",
+   "w": 1000,
+   "h": 1778,
+   "alt": "Ilustración de un callejón empedrado de Londres de noche con una farola",
+   "pie": "Whitechapel, en el East End de Londres, era uno de los barrios más pobres de la ciudad. Recreación."
+  },
+  {
+   "despues": "cronologia",
+   "src": "/img/jack-el-destripador-ilustracion-una-calle-victoriana-con-niebla-y-farolas-encendidas",
+   "w": 1000,
+   "h": 1778,
+   "alt": "Ilustración de una calle victoriana con niebla y farolas encendidas",
+   "pie": "Los cinco asesinatos «canónicos» ocurrieron de noche, entre agosto y noviembre de 1888. Recreación."
+  },
+  {
+   "despues": "versiones",
+   "src": "/img/jack-el-destripador-ilustracion-una-calle-larga-de-casas-adosadas-al-anochecer",
+   "w": 1000,
+   "h": 1778,
+   "alt": "Ilustración de una calle larga de casas adosadas al anochecer",
+   "pie": "Nadie fue juzgado nunca por estos crímenes. Recreación."
+  },
+  {
+   "despues": "sabemos",
+   "src": "/img/jack-el-destripador-ilustracion-la-silueta-de-un-hombre-caminando-junto-a-un-muro-de-ladrillo",
+   "w": 1000,
+   "h": 1778,
+   "alt": "Ilustración de la silueta de un hombre caminando junto a un muro de ladrillo",
+   "pie": "No hay ningún retrato fiable del asesino. Recreación."
+  }
+ ]
+}

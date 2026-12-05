@@ -1,0 +1,158 @@
+{
+ "pregunta": "¿Cómo murió Nikola Tesla y por qué dicen que murió pobre?",
+ "respuesta": "Nikola Tesla murió solo en su habitación del Hotel New Yorker la noche del 7 de enero de 1943, con 86 años. El forense lo atribuyó a una trombosis coronaria.{1} La habitación era la 3327.{3}{2} Llevaba años sin dinero y había tenido que dejar varios hoteles por no pagar, aunque al final la empresa Westinghouse le pagaba el alquiler y una cantidad al mes.{1}",
+ "cronologia": [
+  {
+   "fecha": "10 de julio de 1856",
+   "texto": "Nace en Smiljan, en el Imperio austríaco, en la actual Croacia.{2}",
+   "certeza": "documentado"
+  },
+  {
+   "fecha": "1905",
+   "texto": "Se para su proyecto de la torre de Wardenclyffe.{1} Había hipotecado la propiedad para pagar sus deudas en el hotel Waldorf-Astoria y la pierde en 1915.{1}{2}",
+   "certeza": "documentado"
+  },
+  {
+   "fecha": "1923",
+   "texto": "El hotel St. Regis lo echa por las facturas sin pagar y las quejas por las palomas.{1}",
+   "certeza": "documentado"
+  },
+  {
+   "fecha": "1930 y 1934",
+   "texto": "Tiene que dejar también el Hotel Pennsylvania y el Governor Clinton.{1}",
+   "certeza": "documentado"
+  },
+  {
+   "fecha": "1934",
+   "texto": "Se muda al Hotel New Yorker. Westinghouse empieza a pagarle 125 dólares al mes y el alquiler.{1}",
+   "certeza": "documentado"
+  },
+  {
+   "fecha": "1934",
+   "texto": "Dice a los periodistas que ha diseñado un arma, el «rayo de la muerte», capaz de acabar con las guerras. Nunca explica cómo funciona.{1}",
+   "certeza": "atribuido"
+  },
+  {
+   "fecha": "Otoño de 1937",
+   "texto": "Un taxi lo atropella cuando va a dar de comer a las palomas. Se rompe tres costillas, no va al médico y nunca se recupera del todo.{1}",
+   "certeza": "documentado"
+  },
+  {
+   "fecha": "7 de enero de 1943",
+   "texto": "Muere solo en su habitación. El forense calcula la hora en las 22:30.{1}",
+   "certeza": "documentado"
+  },
+  {
+   "fecha": "8 de enero de 1943",
+   "texto": "Una doncella lo encuentra al entrar pese al cartel de «no molestar».{1}{2}",
+   "certeza": "documentado"
+  },
+  {
+   "fecha": "Enero de 1943",
+   "texto": "A petición del FBI, la Oficina de Propiedad Extranjera se lleva sus pertenencias dos días después de su muerte.{1}",
+   "certeza": "documentado"
+  },
+  {
+   "fecha": "1952",
+   "texto": "Todos sus bienes viajan a Belgrado en 80 baúles con las letras «N.T.».{1}",
+   "certeza": "documentado"
+  },
+  {
+   "fecha": "1957",
+   "texto": "Sus cenizas llegan a Belgrado. Hoy están en una esfera dorada en el Museo Nikola Tesla.{1}",
+   "certeza": "documentado"
+  }
+ ],
+ "versiones": [
+  {
+   "version": "Murió en la pobreza.{2}",
+   "quien": "Versión muy repetida; la Wikipedia en español dice «se dice que murió empobrecido»{2}",
+   "estado": "en parte: tenía deudas y lo echaron de varios hoteles, pero Westinghouse le pagaba el alquiler y una cantidad mensual{1}"
+  },
+  {
+   "version": "Entre sus papeles estaban los planos de un «rayo de la muerte» que podía caer en manos enemigas.{1}",
+   "quien": "Temor del Gobierno de Estados Unidos en plena guerra{1}",
+   "estado": "desmentido, en 1943 el ingeniero John G. Trump revisó sus cosas y no encontró nada peligroso{1}"
+  }
+ ],
+ "contexto": [
+  "Tesla fue uno de los padres de la corriente alterna, que permitió llevar la electricidad a todas partes. Registró más de 280 patentes en 26 países.{2}",
+  "Nunca se ocupó mucho de su dinero. Su gran proyecto, una torre para transmitir sin cables en Wardenclyffe (Long Island), se paró en 1905 cuando los inversores apostaron por Marconi.{1}{2}",
+  "En sus últimos años iba cada día al parque a dar de comer a las palomas. Contaba que una paloma blanca herida lo visitaba a diario, y gastó más de 2000 dólares en curarla.{1}",
+  "Cada año, por su cumpleaños, daba una rueda de prensa en el hotel.{3}"
+ ],
+ "sabemos": [
+  "Murió el 7 de enero de 1943, a los 86 años, solo en su habitación del Hotel New Yorker.{1}{2}",
+  "La causa oficial fue una trombosis coronaria.{1}{2}",
+  "El ingeniero John G. Trump, profesor del MIT, revisó sus papeles durante tres días. En la caja que se suponía que guardaba parte del «rayo de la muerte» había un aparato de medida de hacía 45 años.{1}",
+  "Su archivo tiene más de 160 000 documentos y forma parte del programa Memoria del Mundo de la Unesco.{1}"
+ ],
+ "discute": [
+  "Cuántos días llevaba el cartel de «no molestar». La Wikipedia en inglés habla de tres días; la española, de dos.{1}{2}",
+  "Cuándo fue el funeral. La Wikipedia en inglés lo sitúa el 10 de enero, con un discurso del alcalde La Guardia; la española dice que ese día el alcalde leyó un texto por la radio y que el funeral fue el 12.{1}{2}",
+  "Por qué empezó Westinghouse a pagarle. Hay quien dice que la empresa temía la mala imagen de que su antiguo inventor estrella viviera en la miseria; el pago se presentó como una «consultoría».{1}",
+  "Si el «rayo de la muerte» existió. Tesla dijo haberlo construido y probado, pero nunca lo enseñó.{1}"
+ ],
+ "ensenanza": [
+  "La historia del genio que muere arruinado y olvidado es solo en parte cierta: estaba endeudado, pero una empresa le pagaba la habitación y el alcalde de Nueva York le dedicó un discurso al morir.{1}{2}",
+  "Su leyenda creció después de su muerte. En 1960, la unidad de medida del campo magnético pasó a llamarse «tesla».{2}"
+ ],
+ "fuentes": [
+  {
+   "id": 1,
+   "url": "https://en.wikipedia.org/wiki/Nikola_Tesla",
+   "txt": "Nikola Tesla",
+   "autor": "Wikipedia en inglés",
+   "tipo": "enciclopedia"
+  },
+  {
+   "id": 2,
+   "url": "https://es.wikipedia.org/wiki/Nikola_Tesla",
+   "txt": "Nikola Tesla",
+   "autor": "Wikipedia en español",
+   "tipo": "enciclopedia"
+  },
+  {
+   "id": 3,
+   "url": "https://en.wikipedia.org/wiki/New_Yorker_Hotel",
+   "txt": "New Yorker Hotel",
+   "autor": "Wikipedia en inglés",
+   "tipo": "enciclopedia"
+  }
+ ],
+ "notaImagenes": "Las imágenes de este artículo son recreaciones ilustrativas generadas con inteligencia artificial. No son fotografías de la época y no retratan a personas reales.",
+ "imagenes": [
+  {
+   "despues": "contexto:0",
+   "src": "/img/nikola-tesla-ilustracion-dos-bobinas-que-lanzan-rayos-electricos-en-un-laboratorio-antiguo",
+   "w": 1000,
+   "h": 562,
+   "alt": "Ilustración de dos bobinas que lanzan rayos eléctricos en un laboratorio antiguo",
+   "pie": "Tesla fue uno de los padres de la corriente alterna. Recreación."
+  },
+  {
+   "despues": "cronologia",
+   "src": "/img/nikola-tesla-ilustracion-un-gran-rascacielos-de-hotel-en-manhattan-de-noche-con-nieve-en-la-calle",
+   "w": 1000,
+   "h": 562,
+   "alt": "Ilustración de un gran rascacielos de hotel en Manhattan de noche con nieve en la calle",
+   "pie": "Tesla vivió en el Hotel New Yorker desde 1934 hasta su muerte. Recreación."
+  },
+  {
+   "despues": "versiones",
+   "src": "/img/nikola-tesla-ilustracion-un-pasillo-de-hotel-de-los-anos-cuarenta-con-puertas-cerradas",
+   "w": 1000,
+   "h": 562,
+   "alt": "Ilustración de un pasillo de hotel de los años cuarenta con puertas cerradas",
+   "pie": "La doncella entró pese al cartel de «no molestar». Recreación."
+  },
+  {
+   "despues": "sabemos",
+   "src": "/img/nikola-tesla-ilustracion-muchos-baules-de-viaje-antiguos-apilados-en-un-almacen",
+   "w": 1000,
+   "h": 562,
+   "alt": "Ilustración de muchos baúles de viaje antiguos apilados en un almacén",
+   "pie": "En 1952, sus pertenencias viajaron a Belgrado en 80 baúles. Recreación."
+  }
+ ]
+}

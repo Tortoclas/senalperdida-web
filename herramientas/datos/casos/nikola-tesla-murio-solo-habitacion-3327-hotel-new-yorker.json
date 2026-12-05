@@ -1,0 +1,81 @@
+{
+ "slug": "nikola-tesla-murio-solo-habitacion-3327-hotel-new-yorker",
+ "titulo": "Nikola Tesla: murió solo en la habitación 3327 de un hotel de Nueva York",
+ "tituloSeo": "Nikola Tesla y la habitación 3327",
+ "desc": "Nikola Tesla murió solo en enero de 1943 en la habitación 3327 del Hotel New Yorker. Sus últimos años, las palomas, el «rayo de la muerte» y sus papeles.",
+ "lead": "Enero de 1943. En la puerta de la habitación 3327 del Hotel New Yorker lleva días colgado el cartel de «no molestar». Una doncella decide entrar. Dentro está muerto, solo, a los 86 años, uno de los inventores más famosos de su tiempo: Nikola Tesla.",
+ "lugar": "Hotel New Yorker, Nueva York (Estados Unidos), 1934-1943",
+ "cat": "Historia",
+ "corto": "Nikola Tesla",
+ "fuentes": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Nikola_Tesla",
+   "txt": "Nikola Tesla (Wikipedia en inglés)"
+  },
+  {
+   "url": "https://es.wikipedia.org/wiki/Nikola_Tesla",
+   "txt": "Nikola Tesla (Wikipedia en español)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/New_Yorker_Hotel",
+   "txt": "New Yorker Hotel (Wikipedia en inglés)"
+  }
+ ],
+ "cap": "Recreaciones generadas con IA. No muestran a ninguna persona real.",
+ "saltoGal": false,
+ "galClase": "",
+ "saltoMas": false,
+ "mapa": {
+  "lat": 40.7529,
+  "lon": -73.9934
+ },
+ "orden": -18,
+ "ordenMapa": 33,
+ "modificado": "2026-12-05",
+ "publicado": "2026-12-05",
+ "portada": "/img/nikola-tesla-portada-del-caso.jpg",
+ "ogimg": "/img/nikola-tesla-imagen-para-compartir.jpg",
+ "figs": [
+  {
+   "src": "/img/nikola-tesla-ilustracion-una-habitacion-de-hotel-vacia-de-noche-con-la-ciudad-de-nueva-york-al-fondo.jpg",
+   "srcset": "/img/nikola-tesla-ilustracion-una-habitacion-de-hotel-vacia-de-noche-con-la-ciudad-de-nueva-york-al-fondo-640.jpg 640w, /img/nikola-tesla-ilustracion-una-habitacion-de-hotel-vacia-de-noche-con-la-ciudad-de-nueva-york-al-fondo.jpg 1000w",
+   "sizes": "(max-width:560px) 72vw, 220px",
+   "alt": "Ilustración de una habitación de hotel vacía de noche con la ciudad de Nueva York al fondo",
+   "w": 1000,
+   "h": 562
+  },
+  {
+   "src": "/img/nikola-tesla-ilustracion-varias-palomas-en-la-cornisa-de-un-hotel-alto-con-una-paloma-blanca-delante.jpg",
+   "srcset": "/img/nikola-tesla-ilustracion-varias-palomas-en-la-cornisa-de-un-hotel-alto-con-una-paloma-blanca-delante-640.jpg 640w, /img/nikola-tesla-ilustracion-varias-palomas-en-la-cornisa-de-un-hotel-alto-con-una-paloma-blanca-delante.jpg 1000w",
+   "sizes": "(max-width:560px) 72vw, 220px",
+   "alt": "Ilustración de varias palomas en la cornisa de un hotel alto, con una paloma blanca delante",
+   "w": 1000,
+   "h": 562
+  },
+  {
+   "src": "/img/nikola-tesla-ilustracion-una-bobina-que-lanza-chispas-electricas-violetas-en-un-laboratorio-oscuro.jpg",
+   "srcset": "/img/nikola-tesla-ilustracion-una-bobina-que-lanza-chispas-electricas-violetas-en-un-laboratorio-oscuro-640.jpg 640w, /img/nikola-tesla-ilustracion-una-bobina-que-lanza-chispas-electricas-violetas-en-un-laboratorio-oscuro.jpg 1000w",
+   "sizes": "(max-width:560px) 72vw, 220px",
+   "alt": "Ilustración de una bobina que lanza chispas eléctricas violetas en un laboratorio oscuro",
+   "w": 1000,
+   "h": 562
+  }
+ ],
+ "vtop": {
+  "saltoAntes": false,
+  "texto": "Míralo en vídeo",
+  "botones": [
+   {
+    "href": "https://www.youtube.com/shorts/AJ7OLaho4RM",
+    "boton": "Ver en YouTube"
+   }
+  ]
+ },
+ "video": {
+  "formato": "short",
+  "etiqueta": "Short en YouTube (español)",
+  "id": "AJ7OLaho4RM",
+  "titulo": "Nikola Tesla murió solo y pobre: la habitación 3327",
+  "subido": "2026-10-19T15:25:54-07:00"
+ }
+}

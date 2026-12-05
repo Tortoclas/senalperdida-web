@@ -1,0 +1,85 @@
+{
+ "slug": "unabomber-ted-kaczynski-experimento-harvard-henry-murray",
+ "titulo": "Unabomber: el experimento de Harvard en el que participó Ted Kaczynski",
+ "tituloSeo": "Unabomber y el experimento de Harvard",
+ "desc": "Ted Kaczynski, el Unabomber, pasó 200 horas en un estudio psicológico de Harvard en 1959. Qué se sabe del experimento de Henry Murray y qué no.",
+ "lead": "En 1959, un estudiante de matemáticas de 17 años acepta participar en un estudio de psicología en Harvard. Le piden que escriba sus creencias; después, alguien las ataca delante de un foco y una cámara. Ese estudiante era Ted Kaczynski, el hombre que entre 1978 y 1995 mató a tres personas con bombas enviadas por correo.",
+ "lugar": "Harvard (Massachusetts) y Lincoln (Montana), Estados Unidos, 1959-1996",
+ "cat": "Crimen",
+ "corto": "Unabomber",
+ "fuentes": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Ted_Kaczynski",
+   "txt": "Ted Kaczynski (Wikipedia en inglés)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Henry_Murray",
+   "txt": "Henry Murray (Wikipedia en inglés)"
+  },
+  {
+   "url": "https://www.thecrimson.com/article/2000/7/14/murray-center-seals-kaczynski-data-plondon-buried/",
+   "txt": "Murray Center Seals Kaczynski Data (The Harvard Crimson, 14 de julio de 2000)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Unabomber_(film)",
+   "txt": "Unabomber (film) (Wikipedia en inglés)"
+  }
+ ],
+ "cap": "Recreaciones generadas con IA. No muestran a ninguna persona real.",
+ "saltoGal": false,
+ "galClase": "",
+ "saltoMas": false,
+ "mapa": {
+  "lat": 46.955,
+  "lon": -112.682
+ },
+ "orden": -15,
+ "ordenMapa": 30,
+ "modificado": "2026-12-05",
+ "publicado": "2026-12-05",
+ "portada": "/img/unabomber-portada-del-caso.jpg",
+ "ogimg": "/img/unabomber-imagen-para-compartir.jpg",
+ "figs": [
+  {
+   "src": "/img/unabomber-ilustracion-una-silla-vacia-entre-dos-focos-en-una-sala-oscura.jpg",
+   "srcset": "/img/unabomber-ilustracion-una-silla-vacia-entre-dos-focos-en-una-sala-oscura-640.jpg 640w, /img/unabomber-ilustracion-una-silla-vacia-entre-dos-focos-en-una-sala-oscura.jpg 1000w",
+   "sizes": "(max-width:560px) 72vw, 220px",
+   "alt": "Ilustración de una silla vacía entre dos focos en una sala oscura",
+   "w": 1000,
+   "h": 562
+  },
+  {
+   "src": "/img/unabomber-ilustracion-un-paquete-envuelto-en-papel-marron-junto-a-un-telefono-de-oficina.jpg",
+   "srcset": "/img/unabomber-ilustracion-un-paquete-envuelto-en-papel-marron-junto-a-un-telefono-de-oficina-640.jpg 640w, /img/unabomber-ilustracion-un-paquete-envuelto-en-papel-marron-junto-a-un-telefono-de-oficina.jpg 1000w",
+   "sizes": "(max-width:560px) 72vw, 220px",
+   "alt": "Ilustración de un paquete envuelto en papel marrón junto a un teléfono de oficina",
+   "w": 1000,
+   "h": 562
+  },
+  {
+   "src": "/img/unabomber-ilustracion-un-camino-de-tierra-entre-pinos-y-montanas-de-montana.jpg",
+   "srcset": "/img/unabomber-ilustracion-un-camino-de-tierra-entre-pinos-y-montanas-de-montana-640.jpg 640w, /img/unabomber-ilustracion-un-camino-de-tierra-entre-pinos-y-montanas-de-montana.jpg 1000w",
+   "sizes": "(max-width:560px) 72vw, 220px",
+   "alt": "Ilustración de un camino de tierra entre pinos y montañas de Montana",
+   "w": 1000,
+   "h": 562
+  }
+ ],
+ "vtop": {
+  "saltoAntes": false,
+  "texto": "Míralo en vídeo",
+  "botones": [
+   {
+    "href": "https://www.youtube.com/watch?v=hd70dYCLHi8",
+    "boton": "Ver en YouTube"
+   }
+  ]
+ },
+ "video": {
+  "formato": "largo",
+  "etiqueta": "Vídeo en YouTube (español)",
+  "id": "hd70dYCLHi8",
+  "titulo": "Unabomber: el experimento de Harvard que Netflix no cuenta (1959)",
+  "subido": "2026-11-27T14:54:56-08:00"
+ }
+}

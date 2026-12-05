@@ -13,7 +13,9 @@ const AMP = path.join(__dirname, 'datos', 'ampliado');
 function conAmp(d) { const f = path.join(AMP, d.slug + '.json'); if (fs.existsSync(f)) d.amp = JSON.parse(fs.readFileSync(f, 'utf8')); return d; }
 const cit = t => String(t).replace(/\{(\d+)\}/g, '<sup class="n"><a href="#f$1" aria-label="Fuente $1">[$1]</a></sup>');
 const CZ = { documentado: 'Documentado', atribuido: 'Atribuido', discutido: 'Discutido', desmentido: 'Desmentido', aceptado: 'Aceptado' };
-const czTxt = e => { const k = String(e).split(',')[0].split(' ')[0].replace(/[^a-z]/g, ''); return `<span class="cz ${CZ[k] ? k : 'atribuido'}">${CZ[k] || e}</span>`; };
+const czTxt = e => { const k = String(e).split(',')[0].split(' ')[0].replace(/[^a-z]/g, ''); return `<span class="cz ${CZ[k] ? k : 'atribuido'}">${CZ[k] || sinCitas(e)}</span>`; };
+// En la etiqueta de estado no se pintan las citas {n} (salían como texto); la versión de al lado ya lleva sus fuentes
+const sinCitas = e => String(e).replace(/\{\d+\}/g, '').trim();
 function cargar() {
   return fs.readdirSync(DATOS).filter(x => x.endsWith('.json')).map(f => conAmp(JSON.parse(fs.readFileSync(path.join(DATOS, f), 'utf8')))).sort((a, b) => a.orden - b.orden);
 }
@@ -29,7 +31,7 @@ const figAmp = (A, clave) => (A.imagenes || []).filter(i => i.despues === clave)
 function ampPrevio(A, c) {
   let h = '';
   if (A.cronologia) h += '<h2>Cronología</h2><ol class="tl cr">' + A.cronologia.map(x => `<li><b>${ea(x.fecha)}</b>${czTxt(x.certeza)}${c(x.texto)}</li>`).join('') + '</ol>' + figAmp(A, 'cronologia');
-  if (A.versiones) h += '<div class="verw"><h2>Qué se dijo y qué se sabe</h2><table class="ver"><thead><tr><th>Versión</th><th>Quién la sostuvo</th><th>Estado</th></tr></thead><tbody>' + A.versiones.map(x => `<tr><td>${c(x.version)}</td><td>${c(x.quien)}</td><td>${czTxt(x.estado)}${CZ[String(x.estado).split(',')[0].split(' ')[0].replace(/[^a-z]/g, '')] && /,/.test(x.estado) ? ea(x.estado.split(',').slice(1).join(',').trim()) : ''}</td></tr>`).join('') + '</tbody></table><p class="metodo">Cómo usamos estas etiquetas: <a href="/metodologia/">método y niveles de certeza</a>.</p></div>' + figAmp(A, 'versiones');
+  if (A.versiones) h += '<div class="verw"><h2>Qué se dijo y qué se sabe</h2><table class="ver"><thead><tr><th>Versión</th><th>Quién la sostuvo</th><th>Estado</th></tr></thead><tbody>' + A.versiones.map(x => `<tr><td>${c(x.version)}</td><td>${c(x.quien)}</td><td>${czTxt(x.estado)}${CZ[String(x.estado).split(',')[0].split(' ')[0].replace(/[^a-z]/g, '')] && /,/.test(x.estado) ? ea(sinCitas(x.estado.split(',').slice(1).join(','))) : ''}</td></tr>`).join('') + '</tbody></table><p class="metodo">Cómo usamos estas etiquetas: <a href="/metodologia/">método y niveles de certeza</a>.</p></div>' + figAmp(A, 'versiones');
   if (A.contexto) h += '<h2>Contexto</h2>' + A.contexto.map((x, i) => `<p>${c(x)}</p>` + figAmp(A, 'contexto:' + i)).join('');
   return h;
 }
