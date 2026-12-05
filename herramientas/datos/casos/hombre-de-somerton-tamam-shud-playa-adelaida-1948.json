@@ -61,7 +61,8 @@
    "h": 1778
   }
  ],
- "vtop": {
+ "_nota": "5 dic 2026: el Short cMf7YwTIxRo ya no está en YouTube (retirado). Vídeo oculto hasta tener el enlace nuevo: volver a llamar vtop y video a estas dos claves.",
+ "vtopRetirado": {
   "saltoAntes": false,
   "texto": "Míralo en vídeo",
   "botones": [
@@ -71,7 +72,7 @@
    }
   ]
  },
- "video": {
+ "videoRetirado": {
   "formato": "short",
   "etiqueta": "Short en YouTube (español)",
   "id": "cMf7YwTIxRo",
