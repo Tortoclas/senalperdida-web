@@ -88,5 +88,22 @@
    "w": 1000,
    "h": 562
   }
- ]
+ ],
+ "vtop": {
+  "saltoAntes": false,
+  "texto": "Míralo en vídeo",
+  "botones": [
+   {
+    "href": "https://www.youtube.com/watch?v=LbLxe3vCA0I",
+    "boton": "Ver en YouTube"
+   }
+  ]
+ },
+ "video": {
+  "formato": "largo",
+  "etiqueta": "Vídeo en YouTube (español)",
+  "id": "LbLxe3vCA0I",
+  "titulo": "La mentira detrás de la maldición de Tutankamón",
+  "subido": "2026-12-06T15:41:14-08:00"
+ }
 }
