@@ -1,0 +1,92 @@
+{
+ "slug": "tutankamon-maldicion-lord-carnarvon-howard-carter-1923",
+ "titulo": "La maldición de Tutankamón: qué se sabe de la muerte de Lord Carnarvon y de la tumba de 1922",
+ "tituloSeo": "La maldición de Tutankamón",
+ "desc": "La maldición de Tutankamón nació en la prensa de 1923, no en la tumba. Qué documentan las fuentes sobre Carnarvon, Carter y la tumba.",
+ "lead": "En noviembre de 1922, Howard Carter encuentra en el Valle de los Reyes la tumba de Tutankamón. Cinco meses después muere Lord Carnarvon, que pagaba la excavación, y los periódicos hablan de una maldición. Esta es la historia con lo que dicen las fuentes: lo que se sabe, lo que se discute y lo que no tiene pruebas.",
+ "lugar": "Valle de los Reyes y El Cairo, Egipto, 1922-1939",
+ "cat": "Leyendas",
+ "corto": "Tutankamón",
+ "fuentes": [
+  {
+   "url": "https://tutankhamun.griffith.ox.ac.uk/journals-and-diaries/taa-i2125-53-1st-season",
+   "txt": "1st Season (TAA i.2.1.25-53), diario de Howard Carter (Griffith Institute, Tutankhamun Spatial Archive)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Lady_Evelyn_Beauchamp",
+   "txt": "Lady Evelyn Beauchamp (Wikipedia en inglés)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/George_Herbert,_5th_Earl_of_Carnarvon",
+   "txt": "George Herbert, 5th Earl of Carnarvon (Wikipedia en inglés)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Curse_of_the_pharaohs",
+   "txt": "Curse of the pharaohs (Wikipedia en inglés)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Howard_Carter",
+   "txt": "Howard Carter (Wikipedia en inglés)"
+  },
+  {
+   "url": "https://www.manchester.ac.uk/about/news/90th-anniversary-of-the-curse-of-tutankhamen--how-a-modern-myth-was-born/",
+   "txt": "90th anniversary of the curse of Tutankhamen – how a modern myth was born (Universidad de Mánchester, 2013 (Joyce Tyldesley))"
+  },
+  {
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC139048",
+   "txt": "The mummy's curse: historical cohort study (Mark R. Nelson, BMJ, 2002)"
+  },
+  {
+   "url": "https://archaeology.org/issues/september-october-2022/digs-discoveries/digs-egypt-tut-collar-mystery/",
+   "txt": "The Case of Tut's Missing Collar (Jarrett A. Lobell, Archaeology Magazine, septiembre-octubre de 2022)"
+  },
+  {
+   "url": "https://www.metmuseum.org/press-releases/metropolitan-museum-and-egyptian-government-announce-initiative-to-recognize-egypts-title-to-19-objects-originally-from-tutankhamuns-tomb-2010-news",
+   "txt": "Metropolitan Museum and Egyptian Government Announce Initiative to Recognize Egypt's Title to 19 Objects Originally from Tutankhamun's Tomb (The Metropolitan Museum of Art, nota de prensa de 2010)"
+  },
+  {
+   "url": "https://news.artnet.com/art-world/howard-carter-stole-king-tut-tomb-artifacts-2161023",
+   "txt": "Howard Carter stole artifacts from King Tut's tomb, a newly revealed letter suggests (Artnet News, 2022)"
+  }
+ ],
+ "cap": "Recreaciones generadas con IA. No muestran a ninguna persona real.",
+ "saltoGal": false,
+ "galClase": "",
+ "saltoMas": false,
+ "mapa": {
+  "lat": 25.7402,
+  "lon": 32.6014
+ },
+ "orden": -19,
+ "ordenMapa": 34,
+ "modificado": "2026-12-08",
+ "publicado": "2026-12-08",
+ "portada": "/img/tutankamon-portada-del-caso.jpg",
+ "ogimg": "/img/tutankamon-imagen-para-compartir.jpg",
+ "figs": [
+  {
+   "src": "/img/tutankamon-ilustracion-una-sala-con-carros-y-animales-dorados-a-la-luz-de-una-vela.jpg",
+   "srcset": "/img/tutankamon-ilustracion-una-sala-con-carros-y-animales-dorados-a-la-luz-de-una-vela-640.jpg 640w, /img/tutankamon-ilustracion-una-sala-con-carros-y-animales-dorados-a-la-luz-de-una-vela.jpg 1000w",
+   "sizes": "(max-width:560px) 72vw, 220px",
+   "alt": "Ilustración de una sala con carros y animales dorados a la luz de una vela",
+   "w": 1000,
+   "h": 562
+  },
+  {
+   "src": "/img/tutankamon-ilustracion-un-collar-de-cuentas-doradas-sobre-una-tela-oscura.jpg",
+   "srcset": "/img/tutankamon-ilustracion-un-collar-de-cuentas-doradas-sobre-una-tela-oscura-640.jpg 640w, /img/tutankamon-ilustracion-un-collar-de-cuentas-doradas-sobre-una-tela-oscura.jpg 1000w",
+   "sizes": "(max-width:560px) 72vw, 220px",
+   "alt": "Ilustración de un collar de cuentas doradas sobre una tela oscura",
+   "w": 1000,
+   "h": 562
+  },
+  {
+   "src": "/img/tutankamon-ilustracion-nilo-al-atardecer-con-barcas-de-vela.jpg",
+   "srcset": "/img/tutankamon-ilustracion-nilo-al-atardecer-con-barcas-de-vela-640.jpg 640w, /img/tutankamon-ilustracion-nilo-al-atardecer-con-barcas-de-vela.jpg 1000w",
+   "sizes": "(max-width:560px) 72vw, 220px",
+   "alt": "Ilustración del Nilo al atardecer con barcas de vela",
+   "w": 1000,
+   "h": 562
+  }
+ ]
+}
